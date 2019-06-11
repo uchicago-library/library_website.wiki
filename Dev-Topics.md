@@ -1,0 +1,1 @@
+[React.js and adding a React component to a Wagtail page](https://github.com/uchicago-library/library_website/wiki/React-and-Wagtail)

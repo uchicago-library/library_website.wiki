@@ -1,4 +1,3 @@
-# React and Wagtail
 ## How React is integrated on the site
 React was added to the site following *[a modifed version of this tutorial](https://medium.com/uva-mobile-devhub/set-up-react-in-your-django-project-with-webpack-4fe1f8455396). Which has a nice [code example in GitHub](https://github.com/naomigrace/django-react-webpack).
 

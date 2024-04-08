@@ -20,4 +20,8 @@ The gist of it is, we use npm, babel and webpack to create bundles that are load
    <div id="some-id-our-component-attaches-to"></div>
    {% render_bundle 'ComponentName' %}
 {% endblock %}
-``` 
+```
+## Updating NPM Dependencies
+1. `npm outdated`
+2. `npm update`
+3. `npm run watch`

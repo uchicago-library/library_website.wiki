@@ -1,11 +1,11 @@
 - There is a large [JavaScript](https://www.lib.uchicago.edu/static/base/js/jquery.track-everything.js) that handles all this work for our main websites.
 - By principle, the DOM works as source of truth
 - It relies on custom definitions to be attributed via templates as HTML properties.
-    - `data-ga-action` (defined at a the link `<a>`)
+    - `data-ga-action` (defined at the link `<a>`)
     - `data-ga-category` (can be defined on a parent for all internal links)
     - `data-ga-subcategory` (can be defined on a parent for all internal links)
-    - `data-ga-label` (defined at a the link `<a>`)
-    - `data-ga-position` (defined at a the link `<a>`)
+    - `data-ga-label` (defined at the link `<a>`)
+    - `data-ga-position` (defined at the link `<a>`)
 - In absence, it will pull deduce from the HTML context.
 - There is also a function that pre-populates the HTML with a set of properties when it is too difficult to work on the templates or to deduce from context.
 - Documentation on how some main screens are tracked can be seen in this [Figma file](https://www.figma.com/design/I546YaJgcD4JR1agVR2rxD/Custom-events-documentation?node-id=0-1&t=Y11QGiBVbdz5x0ze-1).

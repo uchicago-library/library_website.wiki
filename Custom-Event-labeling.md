@@ -20,7 +20,56 @@
 - [campub.lib.uchicago.edu](http://campub.lib.uchicago.edu/) (has it’s own script)
 - [researchdata.uchicago.edu](https://researchdata.uchicago.edu/) (has it’s own script)
 
-## New Schema September 25, 2025
+## Some example of rules for populating HTML dynamically
+```.js
+// Example rules for applyHtmlProperties
+var ExampleHtmlPropertyRules = [
+    // 1) Set a data attribute on the first link inside .record div 
+    // using the text of the first heading in the same div as value
+    // only when on guides.lib.uchicago.edu
+    {
+        location: 'guides.lib.uchicago.edu',
+        selector: '.record',
+        childSelector: 'a',
+        attribute: 'data-ga-subcatery',
+        useFirstHeading: true,
+        apply: 'first'
+    },
+    // 2) Set the longest class name from the library widget on the home page
+    // as a data attribute to each link inside the widget
+    {
+        location: LOCATIONS.LIB,
+        selector: '#widget-featured-library-expert',
+        childSelector: 'a',
+        attribute: 'data-test-label',
+        valueFn: function ($items, $target) {
+            var mainClassAttr = $items.attr('class') || '';
+            var mainClass = '';
+            if (mainClassAttr) {
+                var classes = mainClassAttr.split(/\s+/).filter(function (c) { return c; });
+                if (classes.length) {
+                    mainClass = classes.reduce(function (a, b) { return a.length >= b.length ? a : b; }, '');
+                }
+            }
+            if (!mainClass) {
+                mainClass = $target.text().trim();
+            }
+            return mainClass;
+        },
+        apply: 'each'
+    },
+    // 3) Example: derive a role value from a class on the target element (assumes class like 'role-admin' => 'admin')
+    {
+        selector: '.some-role-element',
+        attribute: 'role',
+        value: 'custom-value',
+        overrideIfExists: true,
+        apply: 'each'
+    }
+];
+```
+
+## New Schema (September 25, 2025)
 
 - `name` (action)
     - click (most things)

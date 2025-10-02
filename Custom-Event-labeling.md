@@ -86,7 +86,7 @@ var ExampleHtmlPropertyRules = [
 - `event_subcategory`
     - Recognizable content, function blocks, components.
     - Typically has a conceptual term like: List, Widget, Table, Form, Toolbar, Pagination
-    - ex: Global Navbar, Footer, Left Sidebar, Right Sidebar, Search Widget, *** Widget, Recent News, News List, Search Results List,
+    - ex: Global Navbar, Footer, Left Sidebar, Right Sidebar, Search Widget, *** Widget, Recent News, News List, Search Results List, Your Account Menu,
     - defaults to: `.getAttribute('aria-labelledby')`, `.closest('[id]').getAttribute('id')`
 - `event_label`
     - The actual link or button text, image alt text, or aria-label, role of the link.

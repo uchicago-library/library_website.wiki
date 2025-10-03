@@ -16,9 +16,15 @@
 - [catalog.lib.uchicago.edu](http://catalog.lib.uchicago.edu/)
 - [guides.lib.uchicago.edu](http://guides.lib.uchicago.edu/)
 - [rooms.lib.uchicago.edu](http://rooms.lib.uchicago.edu/)
-- [knowledge.uchicago.edu](https://knowledge.uchicago.edu/)] (in the future, will be called via GTM, will need further customization, or another script)
+- [https://sfx.lib.uchicago.edu/sfx_local](https://sfx.lib.uchicago.edu/sfx_local)
+- [knowledge.uchicago.edu](https://knowledge.uchicago.edu/) (in the future, will be called via GTM, will need further customization, or another script)
 - [campub.lib.uchicago.edu](http://campub.lib.uchicago.edu/) (has it’s own script)
-- [researchdata.uchicago.edu](https://researchdata.uchicago.edu/) (has it’s own script)
+- [researchdata.uchicago.edu](https://researchdata.uchicago.edu/) (has its own script)
+
+## Making changes
+
+Making changes to the script can be tricky. Particularly VuFind labeling has a delicate series of conditions that depends on context, mostly CSS classes.
+Making changes to HTML templates is trivial. Just make sure to follow the Schema below. Values for `category`, `subcategory`, and `label` can defined at an item level or at a parent level.
 
 ## Some example of rules for populating HTML dynamically
 ```.js

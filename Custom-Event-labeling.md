@@ -24,6 +24,7 @@
 ## Making changes
 
 Making changes to the script can be tricky. Particularly VuFind labeling has a delicate series of conditions that depends on context, mostly CSS classes.
+
 Making changes to HTML templates is trivial. Just make sure to follow the Schema below. Values for `category`, `subcategory`, and `label` can defined at an item level or at a parent level.
 
 ## Some example of rules for populating HTML dynamically

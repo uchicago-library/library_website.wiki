@@ -11,15 +11,16 @@
 - Visual documentation on how some main screens are tracked can be seen in this [Figma file](https://www.figma.com/design/I546YaJgcD4JR1agVR2rxD/Custom-events-documentation?node-id=0-1&t=Y11QGiBVbdz5x0ze-1).
 
 ## To-do
+- At the moment we cannot track sessions between different sub-domains. So if someone started a session on guides, and ended in the catalog, we won't know. *How many people come to the catalog from google vs guides?* We don't know. There is a [GA4 solution](https://support.google.com/analytics/answer/10071811?hl=en) which can be automatically or 'manually' with our own code. We tried automatically but it breaks some links and tampers with persistent identifiers because it adds a parameter to each link on a page from any sub-domain that leads to another, which also affects links that eventually lead to a redirect. The best solution would be to implement a small script that fetches the session and user id from GA4, selectively injects it into the URL (or via another method like `localstorage`) and loads it back to GA4 in the next page. So it could be done in the same script.
 
 ## Websites that call the script
 
-- [lib.uchicago.edu](http://lib.uchicago.edu/)
-- [catalog.lib.uchicago.edu](http://catalog.lib.uchicago.edu/)
-- [guides.lib.uchicago.edu](http://guides.lib.uchicago.edu/)
-- [rooms.lib.uchicago.edu](http://rooms.lib.uchicago.edu/)
-- [FindIt!](https://sfx.lib.uchicago.edu/sfx_local)
-- [knowledge.uchicago.edu](https://knowledge.uchicago.edu/) (in the future, will be called via GTM, will need further customization, or another script)
+- Library Website [lib.uchicago.edu](http://lib.uchicago.edu/)
+- Catalog: [catalog.lib.uchicago.edu](http://catalog.lib.uchicago.edu/)
+- LibGuides: [guides.lib.uchicago.edu](http://guides.lib.uchicago.edu/)
+- Rooms: [rooms.lib.uchicago.edu](http://rooms.lib.uchicago.edu/)
+- FindIt!: [sfx.lib.uchicago.edu/sfx_local](https://sfx.lib.uchicago.edu/sfx_local)
+- Knowledge: [knowledge.uchicago.edu](https://knowledge.uchicago.edu/) (in the future, will be called via GTM, will need further customization, or another script)
 - [campub.lib.uchicago.edu](http://campub.lib.uchicago.edu/) (has it’s own script)
 - [researchdata.uchicago.edu](https://researchdata.uchicago.edu/) (has its own script)
 

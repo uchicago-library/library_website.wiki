@@ -12,15 +12,13 @@
 
 ## To-do
 
-- SFX is still missing testing.
-
 ## Websites that call the script
 
 - [lib.uchicago.edu](http://lib.uchicago.edu/)
 - [catalog.lib.uchicago.edu](http://catalog.lib.uchicago.edu/)
 - [guides.lib.uchicago.edu](http://guides.lib.uchicago.edu/)
 - [rooms.lib.uchicago.edu](http://rooms.lib.uchicago.edu/)
-- [https://sfx.lib.uchicago.edu/sfx_local](https://sfx.lib.uchicago.edu/sfx_local)
+- [FindIt!](https://sfx.lib.uchicago.edu/sfx_local)
 - [knowledge.uchicago.edu](https://knowledge.uchicago.edu/) (in the future, will be called via GTM, will need further customization, or another script)
 - [campub.lib.uchicago.edu](http://campub.lib.uchicago.edu/) (has it’s own script)
 - [researchdata.uchicago.edu](https://researchdata.uchicago.edu/) (has its own script)

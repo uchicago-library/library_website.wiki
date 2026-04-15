@@ -95,6 +95,7 @@ var ExampleHtmlPropertyRules = [
     - Global Navbar
 - `event_subcategory`
     - Recognizable content, function blocks, components.
+    - Distinguishes links in the same page with the same inner text or same `data-ga-label`.
     - Typically has a conceptual term like: List, Widget, Table, Form, Toolbar, Pagination
     - ex: Global Navbar, Footer, Left Sidebar, Right Sidebar, Search Widget, *** Widget, Recent News, News List, Search Results List, Your Account Menu,
     - defaults to: `.getAttribute('aria-labelledby')`, `.closest('[id]').getAttribute('id')`

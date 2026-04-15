@@ -6,7 +6,7 @@
     - `data-ga-subcategory` (can be defined on a parent for all internal links)
     - `data-ga-label` (defined at the link `<a>`)
     - `data-ga-position` (defined at the link `<a>`)
-- In absence, it will pull deduce from the HTML context.
+- In absence, it will deduce from the HTML context.
 - There is also a function that pre-populates the HTML with a set of properties when it is too difficult to work on the templates or to deduce from context.
 - Visual documentation on how some main screens are tracked can be seen in this [Figma file](https://www.figma.com/design/I546YaJgcD4JR1agVR2rxD/Custom-events-documentation?node-id=0-1&t=Y11QGiBVbdz5x0ze-1).
 
